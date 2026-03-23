@@ -1,0 +1,28 @@
+# Build artefacts
+build/*.c
+build/*.elf
+build/*.bin
+build/*.o
+
+# Generated MAME softlist (recreated on every build)
+hash/neogeo.xml
+
+# ROM files — do not commit BIOS or third-party ROMs
+roms/*.zip
+
+# MAME runtime directories
+cfg/
+nvram/
+snap/
+snaps/
+inp/
+sta/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# macOS
+.DS_Store

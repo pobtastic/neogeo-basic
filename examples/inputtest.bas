@@ -1,0 +1,38 @@
+10 CLS
+20 PRINT 5, 1, "NEO GEO INPUT TESTER"
+30 PRINT 5, 2, "--------------------"
+
+40 PRINT 3, 4,  "UP    (Arrow Up)   :"
+50 PRINT 3, 5,  "DOWN  (Arrow Down) :"
+60 PRINT 3, 6,  "LEFT  (Arrow Left) :"
+70 PRINT 3, 7,  "RIGHT (Arrow Right):"
+80 PRINT 3, 9,  "BTN A (Left Ctrl)  :"
+90 PRINT 3, 10, "BTN B (Left Alt)   :"
+100 PRINT 3, 11, "BTN C (Space)      :"
+110 PRINT 3, 12, "BTN D (Left Shift) :"
+
+120 PRINT 3, 14, "RAW J VALUE:"
+
+200 WAIT
+210 LET J = JOY(1)
+
+220 IF (J AND 1) <> 0 THEN PRINT 26, 4, "PRESSED"
+230 IF (J AND 1) = 0 THEN PRINT 26, 4, "       "
+240 IF (J AND 2) <> 0 THEN PRINT 26, 5, "PRESSED"
+250 IF (J AND 2) = 0 THEN PRINT 26, 5, "       "
+260 IF (J AND 4) <> 0 THEN PRINT 26, 6, "PRESSED"
+270 IF (J AND 4) = 0 THEN PRINT 26, 6, "       "
+280 IF (J AND 8) <> 0 THEN PRINT 26, 7, "PRESSED"
+290 IF (J AND 8) = 0 THEN PRINT 26, 7, "       "
+300 IF (J AND 16) <> 0 THEN PRINT 26, 9, "PRESSED"
+310 IF (J AND 16) = 0 THEN PRINT 26, 9, "       "
+320 IF (J AND 32) <> 0 THEN PRINT 26, 10, "PRESSED"
+330 IF (J AND 32) = 0 THEN PRINT 26, 10, "       "
+340 IF (J AND 64) <> 0 THEN PRINT 26, 11, "PRESSED"
+350 IF (J AND 64) = 0 THEN PRINT 26, 11, "       "
+360 IF (J AND 128) <> 0 THEN PRINT 26, 12, "PRESSED"
+370 IF (J AND 128) = 0 THEN PRINT 26, 12, "       "
+
+380 PRINTNUM 20, 14, J
+
+390 GOTO 200
